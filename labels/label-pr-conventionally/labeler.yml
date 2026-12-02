@@ -8,4 +8,4 @@ bug:
  - head-branch: ['^bugfix/']
  
 implementation:
- - head-branch: ['^impl*/']
+  - head-branch: ['^impl.*/']
